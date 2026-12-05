@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ネットミーム元ネタ大辞典 — NET MEME ATLAS | 日本と海外の有名ミーム起源解説アーカイブ</title>
+  <meta
+    name="description"
+    content="「ぬるぽ」「現場猫」「Doge」「猫ミーム」「チピチピチャパチャパ」「風呂キャンセル界隈」「イタリアン・ブレインロット」「◯◯すぎて滅」まで、日本と海外の有名ネットミーム42選の元ネタ・初出・拡散経緯・使い方を進化年表・系譜マップ・検定クイズで深く解説する文化アーカイブ辞典。"
+  />
+  <meta name="theme-color" content="#FAF8F4" />
+  <link rel="canonical" href="https://pg-darksan.github.io/net-meme-atlas/" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ja_JP" />
+  <meta property="og:site_name" content="ネットミーム元ネタ大辞典 — NET MEME ATLAS" />
+  <meta property="og:title" content="ネットミーム元ネタ大辞典 — NET MEME ATLAS" />
+  <meta property="og:description" content="1987年原典から2026年最新トレンドまで。日本と海外のネットミーム42選の元ネタ・初出・意味変化を深く解説するアーカイブ辞典。" />
+  <meta property="og:url" content="https://pg-darksan.github.io/net-meme-atlas/" />
+  <meta property="og:image" content="https://pg-darksan.github.io/net-meme-atlas/assets/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Shippori+Mincho:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Early theme boot to prevent flash -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("net_meme_atlas_theme");
+        var preferDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved || (preferDark ? "dark" : "light");
+        if (theme === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      } catch (_) {}
+    })();
+  </script>
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollectionPage",
+      "name": "ネットミーム元ネタ大辞典 — NET MEME ATLAS",
+      "url": "https://pg-darksan.github.io/net-meme-atlas/",
+      "inLanguage": "ja",
+      "description": "日本と海外の有名ネットミーム・構文・スラング42選の一次ソース、初出年、拡散経緯、進化年表、系譜マップ、元ネタ検定クイズを収録したデジタル文化アーカイブ。"
+    }
+  </script>
+</head>
+<body id="top">
+  <a href="#directory" class="skip-link">メインコンテンツへ移動</a>
+
+  <!-- ======================================================================
+       Header
+       ====================================================================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="ネットミーム元ネタ大辞典 トップ">
+        <span class="brand-mark" aria-hidden="true">梗</span>
+        <span class="brand-text">
+          <span class="brand-title">ネットミーム元ネタ大辞典</span>
+          <span class="brand-sub">NET MEME ATLAS</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="主要ナビゲーション">
+        <a href="#directory">ミーム辞典</a>
+        <a href="#timeline">進化年表</a>
+        <a href="#lineage">系譜マップ</a>
+        <a href="#quiz">元ネタ検定</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          href="#visitor-counter"
+          class="header-counter"
+          id="header-counter-link"
+          title="リアルタイム累計来客数（フッター詳細へ）"
+        >
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+          <span class="header-counter-label">来客</span>
+          <span class="header-counter-num tabular" id="header-visitor-count">---</span>
+        </a>
+
+        <a
+          href="https://hisator-notebook.com/"
+          target="_blank"
+          rel="sponsored noopener noreferrer"
+          class="header-pr-pill"
+          id="header-hisator-pr"
+          title="PR広告：HisatorNotebook 公式サイトへ"
+        >
+          <picture>
+            <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+            <img
+              src="./assets/hisator-logo.png"
+              alt=""
+              width="20"
+              height="20"
+              class="header-pr-logo"
+              decoding="async"
+            />
+          </picture>
+          <span class="header-pr-name">HisatorNotebook</span>
+          <span class="pr-mini-badge">PR</span>
+        </a>
+
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle-btn"
+          aria-label="ライト／ダークテーマを切替"
+          title="ライト／ダーク切替"
+        >
+          <svg id="theme-icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="theme-icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none;" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ====================================================================
+         Hero
+         ==================================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-issue-line">
+            <span class="hero-issue-rule" aria-hidden="true"></span>
+            <span>DIGITAL FOLKLORE ARCHIVE · 1987—2026</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-heading">
+            あのネットミーム、<br />元ネタはこれだったのか。
+          </h1>
+
+          <p class="hero-lead">
+            2ちゃんねる黎明期の合言葉「ぬるぽ」から、ニコ動の音MAD、Twitterの「現場猫」「完全に理解した」、世界を席巻した「Doge」「猫ミーム」、そして2025–2026年の「イタリアン・ブレインロット」「◯◯すぎて滅」まで。日本と海外の有名ネットミーム42選を、一次ソース・初出年・意味変化・進化系譜とともに丁寧に紐解くデジタル文化辞典です。
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#directory" class="btn btn-primary" id="hero-explore-btn">
+              元ネタ辞典を探索する
+            </a>
+            <button type="button" class="btn btn-secondary" id="random-meme-btn">
+              今日の1件をランダム表示
+            </button>
+            <a href="#quiz" class="btn btn-ghost" id="hero-quiz-btn">
+              元ネタ検定に挑戦 →
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="アーカイブ概要指標">
+            <div class="metric-item">
+              <span class="metric-value tabular" id="metric-total-memes">42</span>
+              <span class="metric-label">収録ミーム数</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value tabular">1987–2026</span>
+              <span class="metric-label">収録原典・流行年代</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value tabular">4系譜 / 12問</span>
+              <span class="metric-label">文化相関 ＆ 検定</span>
+            </div>
+            <div class="metric-item">
+              <span class="metric-value tabular" id="hero-visitor-count">---</span>
+              <span class="metric-label">累計来客数</span>
+            </div>
+          </div>
+        </div>
+
+        <figure class="hero-poster-wrap">
+          <picture>
+            <source srcset="./assets/hero-poster.webp" type="image/webp" />
+            <img
+              src="./assets/hero-poster.jpg"
+              alt="レトロPC、辞典、猫、レコード、カセットテープ、スマートフォンを線で結んだインターネット文化アーカイブの図録イラスト"
+              width="503"
+              height="692"
+              class="hero-poster-img"
+              fetchpriority="high"
+            />
+          </picture>
+          <figcaption class="hero-poster-caption">
+            <span>FIG.01 — MEME GENEALOGY</span>
+            <span>BBS → SNS → AI ERA</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 1: Meme Dictionary Directory
+         ==================================================================== -->
+    <section class="section" id="directory" aria-labelledby="directory-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 01 · ORIGIN DIRECTORY</p>
+            <h2 class="section-title" id="directory-heading">ネットミーム元ネタ辞典</h2>
+            <p class="section-desc">
+              キーワード検索・カテゴリ・時代・並び替えを組み合わせて、気になるネットスラングや構文の一次ソースを素早く引けます。カードを押すと詳細な起源・拡散史・使用例が開きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="controls-panel" role="region" aria-label="検索と絞り込み">
+          <div class="search-row">
+            <div class="search-box">
+              <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+              <label for="search-input" class="sr-only">ミーム名・元ネタ・キーワードを検索</label>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="ミーム名・元ネタ・作品名・年で検索（例：猫、Java、チリ、2024、ジョジョ）"
+                autocomplete="off"
+              />
+              <button
+                type="button"
+                id="search-clear-btn"
+                class="search-clear-btn"
+                aria-label="検索をクリア"
+                hidden
+              >
+                ✕
+              </button>
+            </div>
+
+            <div>
+              <label for="era-select" class="sr-only">時代で絞り込み</label>
+              <select id="era-select" class="select-control" aria-label="時代で絞り込み">
+                <option value="all">すべての時代</option>
+                <option value="dawn">黎明期（〜2005）</option>
+                <option value="nico">AA・動画黄金期（2006–2013）</option>
+                <option value="twitter">Twitter拡散期（2014–2019）</option>
+                <option value="short">ショート動画・AI期（2020–2026）</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="sort-select" class="sr-only">並び替え</label>
+              <select id="sort-select" class="select-control" aria-label="並び替え">
+                <option value="featured">おすすめ順</option>
+                <option value="newest">年代が新しい順</option>
+                <option value="oldest">年代が古い順</option>
+                <option value="kana">五十音順</option>
+                <option value="saved">ブックマーク済みのみ</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="category-tabs" id="category-tabs" role="tablist" aria-label="カテゴリ絞り込み"></div>
+        </div>
+
+        <div class="results-bar">
+          <div id="results-summary">全 <strong>42</strong> 件を表示中</div>
+          <div class="quick-tags" aria-label="注目キーワード">
+            <span class="quick-tag-label">注目タグ:</span>
+            <button type="button" class="quick-tag-btn" data-quick="猫">猫</button>
+            <button type="button" class="quick-tag-btn" data-quick="構文">構文</button>
+            <button type="button" class="quick-tag-btn" data-quick="2ちゃんねる">2ch</button>
+            <button type="button" class="quick-tag-btn" data-quick="AI">生成AI</button>
+            <button type="button" class="quick-tag-btn" data-quick="流行語">流行語</button>
+            <button type="button" class="quick-tag-btn" data-quick="ジョジョ">ジョジョ</button>
+          </div>
+        </div>
+
+        <div class="meme-grid" id="meme-grid" aria-live="polite"></div>
+
+        <div class="empty-state" id="empty-state" hidden>
+          <h3>該当するネットミームが見つかりませんでした</h3>
+          <p>検索キーワードを短くするか、カテゴリ・時代の絞り込みをリセットしてみてください。</p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">
+            絞り込みをすべてリセット
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Mid-Page Native Sponsor Banner: HisatorNotebook
+         ==================================================================== -->
+    <aside class="sponsor-section" aria-label="スポンサー広告：HisatorNotebook">
+      <div class="container">
+        <div class="sponsor-card" id="mid-hisator-pr">
+          <div class="sponsor-icon-col">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook 公式アイコン"
+                width="72"
+                height="72"
+                class="sponsor-logo"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <span class="sponsor-pr-badge">PR · 広告</span>
+          </div>
+
+          <div>
+            <p class="sponsor-eyebrow">ALL-IN-ONE AI WORKSPACE · Windows / Android</p>
+            <h2 class="sponsor-title">ネット文化のリサーチ・元ネタ相関マップ・広告なし動画視聴を、1つのノートに。</h2>
+            <p class="sponsor-desc">
+              <strong>HisatorNotebook</strong> は、階層マインドマップ・自由ノート・PDF直接書き込み・Office / Markdown編集・広告非表示の集中動画プレイヤー・3大AI（ChatGPT / Gemini / Claude）＆3大 AI CLI 連携を一つにまとめた Windows / Android 向けオールインワン・ワークスペース。気になるトレンドや動画・記事のネタ帳整理、4画面分割でのリサーチにも活躍します。
+            </p>
+            <ul class="sponsor-features">
+              <li>階層マインドマップ ＆ 全体ミニマップ</li>
+              <li>広告なしの集中動画プレイヤー</li>
+              <li>2分割・4画面分割ワークスペース</li>
+              <li>PDF / Office / Markdown 直接編集</li>
+              <li>3大AI ＆ 3大 AI CLI 統合</li>
+            </ul>
+          </div>
+
+          <div class="sponsor-cta">
+            <a
+              class="btn btn-primary"
+              id="ad-mid-cta"
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+            >
+              HisatorNotebook 公式サイトを見る ↗
+            </a>
+            <span class="sponsor-platform-note">Windows 10/11 · Android 8.0+ · 30言語対応</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ====================================================================
+         Section 2: Evolution Timeline (1998 - 2026)
+         ==================================================================== -->
+    <section class="section section-alt" id="timeline" aria-labelledby="timeline-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 02 · CULTURAL CHRONOLOGY</p>
+            <h2 class="section-title" id="timeline-heading">ネットミーム進化年表（1998 — 2026）</h2>
+            <p class="section-desc">
+              テキスト掲示板からニコニコ動画、Twitter（X）、ショート動画、そして生成AI時代へ。メディアの変遷とともにミームがどう姿を変えてきたかを4つの時代で俯瞰します。各ミーム名をクリックすると詳細解説が開きます。
+            </p>
+          </div>
+        </div>
+
+        <div class="timeline-grid" id="timeline-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 3: Genealogy / Lineage Map
+         ==================================================================== -->
+    <section class="section" id="lineage" aria-labelledby="lineage-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 03 · GENEALOGY MAP</p>
+            <h2 class="section-title" id="lineage-heading">つながりで読む「ミーム系譜マップ」</h2>
+            <p class="section-desc">
+              ネットミームは孤立して生まれるのではなく、前の時代の文脈を継承・変奏しながら連鎖します。4つの文化テーマから進化の系譜を辿ってみましょう。
+            </p>
+          </div>
+        </div>
+
+        <div class="lineage-tabs" id="lineage-tabs" role="tablist" aria-label="系譜テーマ選択"></div>
+        <div class="lineage-board" id="lineage-board" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         Section 4: Origin Certification Quiz
+         ==================================================================== -->
+    <section class="section section-alt" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">SECTION 04 · ORIGIN CERTIFICATION</p>
+            <h2 class="section-title" id="quiz-heading">ネットミーム元ネタ検定</h2>
+            <p class="section-desc">
+              普段なんとなく使っているあのフレーズや画像、本当の一次ソースをいくつ知っていますか？ ランダム5問のサクッと検定、または全12問の完全制覇モードに挑戦できます。
+            </p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-primary btn-sm" id="quiz-mode-5">5問サクッと挑戦</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="quiz-mode-12">全12問ガチ検定</button>
+          </div>
+        </div>
+
+        <div class="quiz-shell" id="quiz-shell" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       Footer: Real-Time Visitor Counter + HisatorNotebook PR Card
+       ====================================================================== -->
+  <footer class="site-footer" id="visitor-counter">
+    <div class="container">
+      <div class="footer-grid">
+        <section class="visitor-card" aria-labelledby="vc-heading">
+          <div class="vc-head">
+            <h2 class="vc-title" id="vc-heading">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              来客数カウンター
+            </h2>
+            <span class="vc-status">
+              <span class="vc-dot" id="vc-status-dot" aria-hidden="true"></span>
+              <span id="vc-status-note">集計データを読み込み中…</span>
+            </span>
+          </div>
+
+          <div class="vc-grid">
+            <div class="vc-stat">
+              <div class="vc-stat-label">累計来客数</div>
+              <div class="vc-stat-num">
+                <span id="footer-visitor-count">---</span><span class="vc-stat-unit">人</span>
+              </div>
+            </div>
+            <div class="vc-stat">
+              <div class="vc-stat-label">本日の来客（JST）</div>
+              <div class="vc-stat-num">
+                <span id="today-visitor-count">---</span><span class="vc-stat-unit">人</span>
+              </div>
+            </div>
+            <div class="vc-stat">
+              <div class="vc-stat-label">あなたの訪問回数</div>
+              <div class="vc-stat-num">
+                <span id="personal-visit-count">1</span><span class="vc-stat-unit">回</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="vc-footnote">
+            ※ 同一ブラウザセッション内のリロード重複は除外し、公開環境（GitHub Pages）への全訪問者数をリアルタイム集計しています。キリ番を踏んだ方も安心の現代式カウンターです。
+          </p>
+        </section>
+
+        <aside class="footer-pr-card" id="footer-hisator-pr" aria-label="フッター広告：HisatorNotebook">
+          <div class="footer-pr-head">
+            <picture>
+              <source srcset="./assets/hisator-logo.webp" type="image/webp" />
+              <img
+                src="./assets/hisator-logo.png"
+                alt="HisatorNotebook 公式アイコン"
+                width="44"
+                height="44"
+                class="footer-pr-icon"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <div>
+              <span class="sponsor-pr-badge">PR · 広告</span>
+              <h3 class="footer-pr-title">HisatorNotebook</h3>
+            </div>
+          </div>
+          <p class="footer-pr-desc">
+            マインドマップ・自由ノート・PDF書き込み・広告なしの集中動画プレイヤー・3大AI＆CLI連携を1つに統合した Windows / Android 向けワークスペースアプリ。
+          </p>
+          <div>
+            <a
+              href="https://hisator-notebook.com/"
+              target="_blank"
+              rel="sponsored noopener noreferrer"
+              class="btn btn-secondary"
+              id="ad-footer-cta"
+            >
+              hisator-notebook.com を見る ↗
+            </a>
+          </div>
+        </aside>
+      </div>
+
+      <div class="footer-bottom">
+        <p style="margin:0;">
+          © 2026 ネットミーム元ネタ大辞典 — NET MEME ATLAS. 各作品・キャラクター・商標の権利はそれぞれの権利者に帰属します。
+        </p>
+        <div class="footer-links">
+          <a href="#top">トップへ戻る</a>
+          <a href="#directory">ミーム辞典</a>
+          <a href="#timeline">進化年表</a>
+          <a href="#lineage">系譜マップ</a>
+          <a href="#quiz">元ネタ検定</a>
+          <a href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook (PR)</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       Meme Detail Modal
+       ====================================================================== -->
+  <div class="modal-backdrop" id="meme-modal" role="dialog" aria-modal="true" aria-labelledby="modal-meme-title" hidden>
+    <div class="modal-dialog" id="meme-modal-dialog">
+      <div class="modal-header">
+        <div class="modal-head-left">
+          <div class="seal-stamp modal-seal" id="modal-meme-seal" aria-hidden="true">梗</div>
+          <div>
+            <div class="meme-code-row">
+              <span class="meme-code" id="modal-meme-code">ARCH-01</span>
+              <span class="meme-year-chip" id="modal-meme-year">2002年</span>
+              <span class="meme-cat-label" id="modal-meme-cat">カテゴリ</span>
+            </div>
+            <h2 class="modal-title" id="modal-meme-title">ミーム名</h2>
+            <p class="modal-sub" id="modal-meme-sub">読み / 別名</p>
+          </div>
+        </div>
+        <button type="button" class="modal-close-btn" id="modal-close-btn" aria-label="詳細を閉じる">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-meta-strip">
+          <div class="modal-meta-box">
+            <div class="modal-meta-k">初出・流行期</div>
+            <div class="modal-meta-v" id="modal-meta-year">-</div>
+          </div>
+          <div class="modal-meta-box">
+            <div class="modal-meta-k">発祥・主要媒体</div>
+            <div class="modal-meta-v" id="modal-meta-platform">-</div>
+          </div>
+          <div class="modal-meta-box">
+            <div class="modal-meta-k">時代区分</div>
+            <div class="modal-meta-v" id="modal-meta-era">-</div>
+          </div>
+        </div>
+
+        <blockquote class="modal-tagline-quote" id="modal-tagline"></blockquote>
+
+        <div class="modal-block">
+          <h3><span class="modal-block-tag">ORIGIN</span> 元ネタ・一次ソース</h3>
+          <p id="modal-origin-summary" style="font-weight:600;color:var(--ink);margin-bottom:8px;"></p>
+          <p id="modal-origin-detail"></p>
+        </div>
+
+        <div class="modal-block">
+          <h3><span class="modal-block-tag">HISTORY</span> 拡散と意味変化の経緯</h3>
+          <p id="modal-spread-history"></p>
+        </div>
+
+        <div class="modal-block">
+          <h3><span class="modal-block-tag">USAGE</span> よくある使い方・例文</h3>
+          <ul class="modal-examples" id="modal-examples"></ul>
+        </div>
+
+        <div class="modal-caution" id="modal-caution-box">
+          <strong>使うときの注意点・トリビア</strong>
+          <span id="modal-caution"></span>
+        </div>
+
+        <div class="modal-block" id="modal-related-block">
+          <h3><span class="modal-block-tag">RELATED</span> 関連するネットミーム（クリックで移動）</h3>
+          <div class="modal-related-list" id="modal-related-list"></div>
+        </div>
+
+        <div class="modal-actions-bar">
+          <div class="modal-action-group">
+            <button type="button" class="btn btn-secondary btn-sm" id="modal-hee-btn">
+              へぇ〜！ (<span class="tabular" id="modal-hee-count">0</span>)
+            </button>
+            <button type="button" class="btn btn-secondary btn-sm" id="modal-bookmark-btn">
+              ブックマーク
+            </button>
+          </div>
+          <div class="modal-action-group">
+            <button type="button" class="btn btn-ghost btn-sm" id="modal-copy-link-btn">
+              この元ネタのURLをコピー
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./counter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
