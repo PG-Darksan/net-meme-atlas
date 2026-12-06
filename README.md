@@ -2,7 +2,7 @@
 
 日本と海外の有名ネットミーム・構文・スラング・動画トレンド42選の**一次ソース・初出年・拡散経緯・使い方・注意点**を、進化年表・系譜マップ・元ネタ検定クイズとともに体系的に解説するデジタル文化アーカイブです。
 
-🌐 **公開URL（GitHub Pages）**: https://pg-darksan.github.io/net-meme-atlas/
+🌐 **公開URL（GitHub Pages）**: https://net-meme-atlas.hisator-notebook.com/
 
 ## 主な機能
 
