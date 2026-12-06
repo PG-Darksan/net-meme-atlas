@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://net-meme-atlas.hisator-notebook.com/
+Sitemap: https://net-meme-atlas.hisator-notebook.com/sitemap.xml
